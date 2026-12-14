@@ -260,7 +260,7 @@
             '.fx{flex-basis:calc(100% + 36px);margin:2px -18px -16px;background:' + p + ';color:#fff;border-radius:0 0 13px 13px;text-align:center;font-size:13px;font-weight:700;padding:8px}' +
             '.rd{flex:none;width:20px;height:20px;border-radius:50%;border:2px solid #b9b0b4;align-self:flex-start;margin-top:1px}.op.on .rd{border-color:' + tinta + ';background:radial-gradient(' + tinta + ' 0 5px,transparent 5.6px)}' +
             '.grd{grid-template-columns:repeat(4,1fr);gap:10px}.grd .op{justify-content:center;padding:16px 6px}.grd .tx{flex:none}.grd .seta{display:none}' +
-            '.total{display:none;background:' + fundo + ';box-shadow:0 -6px 18px rgba(40,10,20,.06);padding:12px 36px 16px}.total.on{display:block}.total .btn.pulsa{animation:pulsa .45s ease}@keyframes pulsa{50%{transform:scale(1.035)}}.total div{display:flex;justify-content:space-between;font-size:14px;margin-bottom:8px}.total b{font-size:16px}' +
+            '.total{display:none;background:' + fundo + ';box-shadow:0 -6px 18px rgba(40,10,20,.06);padding:12px 36px 16px}.total.on{display:block}.total .sm{font-size:12.5px;color:' + t2 + ';margin-bottom:3px}.pa{font-style:normal;font-weight:700;font-size:17px;color:' + tinta + '}.pa:empty{display:none}.pa s{font-weight:400;font-size:13px;color:' + t2 + ';margin-left:8px}.ctx .pa{font-size:13px}.ctx .pa s{font-size:11.5px;margin-left:6px}.total .btn.pulsa{animation:pulsa .45s ease}@keyframes pulsa{50%{transform:scale(1.035)}}.total div{display:flex;justify-content:space-between;font-size:14px;margin-bottom:8px}.total b{font-size:16px}' +
             '.btn{background:' + p + ';border-radius:12px;min-height:52px;font-size:15px;font-weight:700;letter-spacing:0}.btn.sec{background:#fff;color:' + tinta + ';border:1.5px solid ' + linha + '}.btn.zp{background:#128c4b}' +
             '.dc{border:1.5px solid ' + linha + ';padding:18px;margin-bottom:12px}.dc:hover{border-color:' + tinta + '}.dc svg{color:' + tinta + ';width:24px;height:24px}.dc h4{font-size:15.5px}.dc p{font-size:13.5px;color:' + t2 + '}.dc.zp svg{color:#128c4b}' +
             '.avz{display:flex;gap:12px;align-items:center;background:#fff;border:1.5px solid ' + linha + ';padding:13px 16px;margin-top:14px;text-decoration:none;color:inherit;font-size:13.5px}.avz svg{color:#128c4b;flex:none}.avz b{display:block;font-size:14px}.avz span{flex:1;color:' + t2 + '}.avz b{color:' + tinta + '}' +
@@ -272,7 +272,7 @@
             '.rs .tt{display:flex;justify-content:space-between;border-top:1px solid ' + linha + ';padding-top:14px;font-size:17px;font-weight:700}.muda{background:#fff7e0;border:1.5px solid #efd58a;border-radius:16px;padding:13px 16px;margin-bottom:14px;font-size:13.5px;line-height:1.45}.muda b{display:block;margin-bottom:2px}' +
             'select,.fld input{background:#fff;border-color:#cfc6ca;height:46px;border-radius:10px}.tb{background:#fff}.zfl{display:none}' +
             '.op:focus-visible,.dc:focus-visible,.btn:focus-visible,.x:focus-visible,.back:focus-visible,.avz:focus-visible,.tg button:focus-visible,summary:focus-visible{outline:3px solid ' + p + ';outline-offset:2px}' +
-            '@media(max-width:860px){.pn{grid-template-columns:minmax(0,1fr)}.esq{display:none}.passos,.faixa,.hd,.bd,.total,.ft{grid-column:1}.passos{margin:24px 54px 20px}.back{left:8px}.x{right:8px}.hd{padding:16px 18px 2px}.hd h2{font-size:20px}.bd{padding:14px 18px 22px}.total{padding:12px 18px 14px}.ft{padding:4px 18px 8px;font-size:11.5px;gap:4px 12px}' +
+            '@media(max-width:860px){.pn{grid-template-columns:minmax(0,1fr);grid-template-rows:auto auto auto auto minmax(0,1fr) auto auto}.esq{display:none}.ctx{display:flex;grid-column:1;grid-row:3;margin:12px 18px 0;padding:6px 14px 6px 6px;background:#fff;border:1px solid ' + linha + ';border-radius:14px;gap:10px;align-items:center}.ctx img{width:40px;height:40px}.ctx small{display:none}.ctx span{flex:1;min-width:0;grid-template-columns:minmax(0,1fr)}.ctx .pa{display:block}.ctx b{display:block;font-size:13px;font-weight:600;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.hd{grid-row:4}.bd{grid-row:5}.total{grid-row:6}.ft{grid-row:7}.passos,.faixa,.hd,.bd,.total,.ft{grid-column:1}.passos{margin:24px 54px 20px}.back{left:8px}.x{right:8px}.hd{padding:16px 18px 2px}.hd h2{font-size:20px}.bd{padding:14px 18px 22px}.total{padding:12px 18px 14px}.ft{padding:4px 18px 8px;font-size:11.5px;gap:4px 12px}' +
                 '.op{padding:14px;gap:10px}.op .ic{width:40px}.op img{width:50px;height:50px}.fx{margin:2px -14px -14px;flex-basis:calc(100% + 28px)}.op .pr{font-size:14px;padding-left:0}.grd{grid-template-columns:repeat(3,1fr)}.sb2 td,.sb2 th{padding:8px 10px}}';
     }
     var CK = '<svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12.5l5.5 5.5L20 7"/></svg>';
@@ -305,11 +305,30 @@
     function pintaTotal(e) {   // etapa de marcar: opção escolhida + preço + Continuar
         if (!ui.t) return; var o = e && e.marcar && (e.opcoes || []).filter(function (x) { return String(x.id) === st.marcada; })[0];
         ui.t.classList.toggle('on', !!o); if (!o) { ui.t.innerHTML = ''; return; }
-        ui.t.innerHTML = '<div><span>Sua lente</span><b>' + esc(o.preco || '') + '</b></div><button type="button" class="btn" data-a="continua">Continuar</button>';
+        var pa = precoArmacao(), pl = precoBr(o.preco);
+        ui.t.innerHTML = (pa && pl ? '<div class="sm"><span>Armação ' + brl(pa) + ' + lente ' + brl(pl) + '</span></div><div><span>Total</span><b>' + brl(pa + pl) + '</b></div>' : '<div><span>Sua lente</span><b>' + esc(o.preco || '') + '</b></div>') + '<button type="button" class="btn" data-a="continua">Continuar</button>';
         [].forEach.call(ui.b.querySelectorAll('.op'), function (b) { var s = b.getAttribute('data-op') === st.marcada; b.classList.toggle('on', s); b.setAttribute('aria-pressed', s); });
+    }
+    function precoBr(t) { var m = String(t || '').replace(/\s/g, '').match(/(\d{1,3}(?:\.\d{3})+|\d+)(?:,(\d{1,2}))?/); return m ? Number(m[1].replace(/\./g, '') + '.' + (m[2] || '0')) : 0; }
+    function precoPagina() {   // 14/12/2026: preço da variante escolhida (com promoção), como a loja mostra na página
+        var r = { preco: 0, de: 0 };
+        try {
+            var p = document.getElementById('price_display') || document.querySelector('.js-product-form .js-price-display,.js-price-display');
+            if (p) r.preco = precoBr(p.textContent) || (Number(p.getAttribute('data-product-price')) / 100) || 0;
+            var c = document.getElementById('compare_price_display') || document.querySelector('.js-compare-price-display');
+            if (c && getComputedStyle(c).display !== 'none' && String(c.textContent).trim()) r.de = precoBr(c.textContent);
+            if (!(r.de > r.preco)) r.de = 0;
+        } catch (e) {}
+        return r;
+    }
+    function pintaArmacao() {
+        if (!DIV() || !sh) return;
+        var a = precoArmacao(), d = precoPagina().de, h = a ? brl(a) + (d ? ' <s>' + brl(d) + '</s>' : '') : '';
+        [].forEach.call(sh.querySelectorAll('.pa'), function (x) { x.innerHTML = h; });
     }
     function precoArmacao() {
         if (Number(window.PLL_PRECO_ARMACAO) > 0) return Number(window.PLL_PRECO_ARMACAO);
+        var pp = precoPagina().preco; if (pp > 0) return pp;
         try { var ps = LS.variants.map(function (v) { return Number(v.price_number); }); if (ps[0] > 0 && ps.every(function (x) { return x === ps[0]; })) return ps[0]; } catch (e) {}
         return 0;
     }
@@ -416,8 +435,8 @@
         sh.innerHTML = '<style id="s">' + css() + NOZOOM + '</style><div class="ov"><div class="pn" role="dialog" aria-modal="true">' +
             (function () { var v = L.visual || {}, t = String(v.titulo_topo || '').trim(), lg = String(v.logo || '').trim();   // topo só se tiver título ou logo
                 return t || lg ? '<div class="topo">' + (t ? '<h1>' + esc(t) + '</h1>' : '') + (lg ? '<img src="' + esc(lg) + '" alt="">' : '') + '</div>' : ''; })() +
-            (DIV() ? '<div class="esq">' + (V('logo_lateral', '') ? '<img class="lg" src="' + esc(V('logo_lateral', '')) + '" alt="">' : '') + (fotoArmacao() ? '<img class="ft2" src="' + esc(fotoArmacao()) + '" alt="">' : '') + '<b>' + esc(produtoNome()) + '</b></div><div class="faixa">' + esc(V('faixa', '')) + '</div><div class="total"></div>' : '') +
-            '<div class="ctx">' + (fotoArmacao() ? '<img src="' + esc(fotoArmacao()) + '" alt="">' : '<span class="ctx-ic">' + IC.oculos + '</span>') + '<span><small>' + esc(T('ctx_rotulo', 'Lentes para a sua armação')) + '</small><b>' + esc(produtoNome()) + '</b></span></div>' +
+            (DIV() ? '<div class="esq">' + (V('logo_lateral', '') ? '<img class="lg" src="' + esc(V('logo_lateral', '')) + '" alt="">' : '') + (fotoArmacao() ? '<img class="ft2" src="' + esc(fotoArmacao()) + '" alt="">' : '') + '<b>' + esc(produtoNome()) + '</b><em class="pa"></em></div><div class="faixa">' + esc(V('faixa', '')) + '</div><div class="total"></div>' : '') +
+            '<div class="ctx">' + (fotoArmacao() ? '<img src="' + esc(fotoArmacao()) + '" alt="">' : '<span class="ctx-ic">' + IC.oculos + '</span>') + '<span><small>' + esc(T('ctx_rotulo', 'Lentes para a sua armação')) + '</small><b>' + esc(produtoNome()) + '</b>' + (DIV() ? '<em class="pa"></em>' : '') + '</span></div>' +
             '<div class="passos"></div>' +
             '<div class="hd"><h2></h2><p></p><button class="x" aria-label="Fechar">' + IC.fechar + '</button></div><div class="bd"></div><div class="ft"></div>' +
             '<a class="pw" href="https://provoulevou.com.br?utm_source=widget&utm_medium=lojista&utm_campaign=' + encodeURIComponent(LOJA) + '" target="_blank" rel="noopener"><span>Powered by</span><img src="' + LOGO_PL + '" alt="Provou Levou"></a></div></div>';
@@ -442,7 +461,7 @@
         }
     }
     function abre() {
-        monta(); zera();
+        monta(); zera(); pintaArmacao();
         ui.ov.classList.add('on'); document.documentElement.style.overflow = 'hidden';
         track('abriu', { origem: 'botao_produto' });
         // 03/11/2026 (Lucas): quem já deixou o WhatsApp no provador não vê a captura. Só pula com celular de verdade (DDD + 9 + 8 dígitos, sem número repetido)
