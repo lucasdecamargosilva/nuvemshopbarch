@@ -260,7 +260,7 @@
             '.fx{flex-basis:calc(100% + 36px);margin:2px -18px -16px;background:' + p + ';color:#fff;border-radius:0 0 13px 13px;text-align:center;font-size:13px;font-weight:700;padding:8px}' +
             '.rd{flex:none;width:20px;height:20px;border-radius:50%;border:2px solid #b9b0b4;align-self:flex-start;margin-top:1px}.op.on .rd{border-color:' + tinta + ';background:radial-gradient(' + tinta + ' 0 5px,transparent 5.6px)}' +
             '.grd{grid-template-columns:repeat(4,1fr);gap:10px}.grd .op{justify-content:center;padding:16px 6px}.grd .tx{flex:none}.grd .seta{display:none}' +
-            '.total{display:none;background:' + fundo + ';box-shadow:0 -6px 18px rgba(40,10,20,.06);padding:12px 36px 16px}.total.on{display:block}.total div{display:flex;justify-content:space-between;font-size:14px;margin-bottom:8px}.total b{font-size:16px}' +
+            '.total{display:none;background:' + fundo + ';box-shadow:0 -6px 18px rgba(40,10,20,.06);padding:12px 36px 16px}.total.on{display:block}.total .btn.pulsa{animation:pulsa .45s ease}@keyframes pulsa{50%{transform:scale(1.035)}}.total div{display:flex;justify-content:space-between;font-size:14px;margin-bottom:8px}.total b{font-size:16px}' +
             '.btn{background:' + p + ';border-radius:12px;min-height:52px;font-size:15px;font-weight:700;letter-spacing:0}.btn.sec{background:#fff;color:' + tinta + ';border:1.5px solid ' + linha + '}.btn.zp{background:#128c4b}' +
             '.dc{border:1.5px solid ' + linha + ';padding:18px;margin-bottom:12px}.dc:hover{border-color:' + tinta + '}.dc svg{color:' + tinta + ';width:24px;height:24px}.dc h4{font-size:15.5px}.dc p{font-size:13.5px;color:' + t2 + '}.dc.zp svg{color:#128c4b}' +
             '.avz{display:flex;gap:12px;align-items:center;background:#fff;border:1.5px solid ' + linha + ';padding:13px 16px;margin-top:14px;text-decoration:none;color:inherit;font-size:13.5px}.avz svg{color:#128c4b;flex:none}.avz b{display:block;font-size:14px}.avz span{flex:1;color:' + t2 + '}.avz b{color:' + tinta + '}' +
@@ -772,7 +772,11 @@
         if (a === 'zapok') return zapOk();
         if (a === 'rxvolta') { st.rx.passo = 'decisao'; return mostra(st.idx); }
         if (a === 'op') { var o = (e.opcoes || []).filter(function (x) { return String(x.id) === t.getAttribute('data-op'); })[0]; if (o) avanca(e, o); return; }
-        if (a === 'marca') { st.marcada = t.getAttribute('data-op'); return pintaTotal(e); }
+        if (a === 'marca') {   // 14/12: clicar na opção que já está marcada (a padrão vem marcada) avança, como nas outras telas
+            var ja = st.marcada === t.getAttribute('data-op'); st.marcada = t.getAttribute('data-op');
+            if (ja) { var oj = (e.opcoes || []).filter(function (x) { return String(x.id) === st.marcada; })[0]; if (oj) return avanca(e, oj); }
+            pintaTotal(e); var bc = ui.t && ui.t.querySelector('.btn'); if (bc) { bc.classList.remove('pulsa'); void bc.offsetWidth; bc.classList.add('pulsa'); } return;
+        }
         if (a === 'continua') { var om = (e.opcoes || []).filter(function (x) { return String(x.id) === st.marcada; })[0]; if (om) avanca(e, om); return; }
         if (a === 'ilu') { var bx = t.closest('.ilu'), cm = t.getAttribute('data-v') === 'com'; bx.classList.toggle('com', cm); [].forEach.call(bx.querySelectorAll('.tg button'), function (b) { b.classList.toggle('on', b === t); }); bx.querySelector('.leg').textContent = cm ? 'O filtro segura parte da luz azul antes de chegar aos olhos.' : 'A luz azul das telas passa direto pela lente comum.'; return; }
         if (a === 'rxtabela') { st.rx.passo = 'tabela'; st.rx.metodo = 'manual'; return mostra(st.idx); }
